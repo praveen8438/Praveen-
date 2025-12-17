@@ -1,0 +1,5 @@
+{
+  "name": "CyberGuard Tool",
+  "description": "A comprehensive Cyber Security utility featuring a Password Strength Checker and an AI-powered Phishing URL Detector. Built to educate and protect.",
+  "requestFramePermissions": []
+}
